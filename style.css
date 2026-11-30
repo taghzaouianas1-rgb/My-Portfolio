@@ -62,7 +62,7 @@ body::after {
   100% { transform: scale(1.02) translate(1%, -1%); }
 }
 
-/* Ambient Floating Lighting Orbs */
+
 .ambient-glow {
   position: fixed;
   pointer-events: none;
